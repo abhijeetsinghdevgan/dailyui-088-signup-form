@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Register for the Aurora Lens giveaway — win a free Northern Lights photography retreat in Iceland."
+    />
+    <title>Aurora Lens — Sign Up</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <meta property="og:title" content="Aurora Lens — Sign Up Form" />
+    <meta property="og:description" content="Daily UI #088 — Northern Lights photography retreat giveaway registration." />
+    <meta property="og:image" content="assets/preview.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="aurora" aria-hidden="true">
+      <span class="aurora__band aurora__band--1"></span>
+      <span class="aurora__band aurora__band--2"></span>
+      <span class="aurora__band aurora__band--3"></span>
+    </div>
+
+    <div class="stars" aria-hidden="true"></div>
+
+    <main class="page">
+      <header class="brand">
+        <div class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5" opacity="0.4" />
+            <path
+              d="M20 6 L22 16 L32 18 L22 20 L20 30 L18 20 L8 18 L18 16 Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <span class="brand__name">Aurora Lens</span>
+      </header>
+
+      <section class="signup" aria-labelledby="signup-heading">
+        <div class="signup__intro">
+          <p class="signup__eyebrow">Giveaway · 3 spots</p>
+          <h1 id="signup-heading" class="signup__title">
+            Chase the lights.<br />Capture the sky.
+          </h1>
+          <p class="signup__desc">
+            Enter to win a 4-night Northern Lights photography retreat in
+            Reykjavík — flights, lodge stay, and guided shoots included.
+          </p>
+
+          <ul class="perks" aria-label="What's included">
+            <li class="perks__item">
+              <span class="perks__icon" aria-hidden="true">◈</span>
+              Pro mentor on every shoot
+            </li>
+            <li class="perks__item">
+              <span class="perks__icon" aria-hidden="true">◈</span>
+              Sony A7 kit for the week
+            </li>
+            <li class="perks__item">
+              <span class="perks__icon" aria-hidden="true">◈</span>
+              Portfolio review session
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" id="signup-form" novalidate>
+          <div class="form__row form__row--split">
+            <div class="field">
+              <label class="field__label" for="first-name">First name</label>
+              <input
+                class="field__input"
+                type="text"
+                id="first-name"
+                name="firstName"
+                autocomplete="given-name"
+                required
+                placeholder="Maya"
+              />
+              <span class="field__error" role="alert"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="last-name">Last name</label>
+              <input
+                class="field__input"
+                type="text"
+                id="last-name"
+                name="lastName"
+                autocomplete="family-name"
+                required
+                placeholder="Chen"
+              />
+              <span class="field__error" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="email">Email</label>
+            <input
+              class="field__input"
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              required
+              placeholder="maya@example.com"
+            />
+            <span class="field__error" role="alert"></span>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="instagram">Instagram handle</label>
+            <div class="field__addon-wrap">
+              <span class="field__addon" aria-hidden="true">@</span>
+              <input
+                class="field__input field__input--addon"
+                type="text"
+                id="instagram"
+                name="instagram"
+                autocomplete="username"
+                placeholder="yourportfolio"
+                pattern="^[a-zA-Z0-9._]{1,30}$"
+              />
+            </div>
+            <span class="field__hint">Optional — we review photo submissions here</span>
+            <span class="field__error" role="alert"></span>
+          </div>
+
+          <fieldset class="field field--group">
+            <legend class="field__label">Experience level</legend>
+            <div class="pill-group" role="radiogroup" aria-label="Experience level">
+              <label class="pill">
+                <input type="radio" name="experience" value="beginner" required />
+                <span class="pill__text">Beginner</span>
+              </label>
+              <label class="pill">
+                <input type="radio" name="experience" value="intermediate" />
+                <span class="pill__text">Intermediate</span>
+              </label>
+              <label class="pill">
+                <input type="radio" name="experience" value="advanced" />
+                <span class="pill__text">Advanced</span>
+              </label>
+            </div>
+            <span class="field__error" role="alert"></span>
+          </fieldset>
+
+          <div class="field field--checkbox">
+            <label class="checkbox">
+              <input class="checkbox__input" type="checkbox" name="terms" required />
+              <span class="checkbox__box" aria-hidden="true"></span>
+              <span class="checkbox__label">
+                I agree to the
+                <a href="#" class="link">contest rules</a>
+                and
+                <a href="#" class="link">privacy policy</a>
+              </span>
+            </label>
+            <span class="field__error" role="alert"></span>
+          </div>
+
+          <label class="checkbox checkbox--muted">
+            <input class="checkbox__input" type="checkbox" name="newsletter" />
+            <span class="checkbox__box" aria-hidden="true"></span>
+            <span class="checkbox__label">Send me aurora forecasts & workshop drops</span>
+          </label>
+
+          <button class="btn" type="submit">
+            <span class="btn__text">Enter the giveaway</span>
+            <span class="btn__arrow" aria-hidden="true">→</span>
+          </button>
+
+          <p class="form__fine">
+            Closes <time datetime="2026-06-15">June 15, 2026</time> · Winners notified by email
+          </p>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <p>Daily UI #088 · Sign Up Form</p>
+        <p class="footer__tag">#DailyUI</p>
+      </footer>
+    </main>
+
+    <dialog class="modal" id="success-modal" aria-labelledby="modal-title">
+      <div class="modal__inner">
+        <div class="modal__glow" aria-hidden="true"></div>
+        <div class="modal__icon" aria-hidden="true">✦</div>
+        <h2 id="modal-title" class="modal__title">You're in the draw!</h2>
+        <p class="modal__text" id="modal-message">
+          Good luck — we'll reach out if you're selected.
+        </p>
+        <button class="btn btn--secondary" type="button" id="modal-close">
+          Back to form
+        </button>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
