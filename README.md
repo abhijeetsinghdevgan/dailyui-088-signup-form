@@ -1,6 +1,6 @@
 # Daily UI #088 — Sign Up Form
 
-![Aurora Lens sign-up form preview](./assets/preview.svg)
+![Aurora Lens sign-up form preview](./assets/preview.png)
 
 **Aurora Lens** — a giveaway registration screen for a Northern Lights photography retreat in Iceland. Built for [Daily UI](https://www.dailyui.co/) challenge **#088**.
 
@@ -44,7 +44,8 @@ npx serve .
 ├── assets/
 │   ├── favicon.svg     # Browser tab icon
 │   ├── logo.svg        # Brand mark
-│   └── preview.svg     # README / social preview
+│   ├── preview.png     # README / social preview (screenshot)
+│   └── preview.svg     # Vector mockup (not shown in GitHub README)
 └── README.md
 ```
 
@@ -78,7 +79,5 @@ MIT — free to use, modify, and share.
 ---
 
 <p align="center">
-  <img src="./assets/logo.svg" width="32" alt="Aurora Lens logo" />
-  <br />
-  <sub>Daily UI #088 · Sign Up Form</sub>
+  <sub>✦ Aurora Lens · Daily UI #088 · Sign Up Form</sub>
 </p>
